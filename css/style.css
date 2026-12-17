@@ -61,6 +61,21 @@ main.container { max-width: 1050px; }
 footer { margin-top: 30px; color: #555; }
 
 
+.lembrete {
+  background: #fff3cd;
+  border: 2px solid #e8590c;
+  border-radius: 8px;
+  padding: 10px 15px;
+  max-width: 320px;
+}
+.lembrete {margin-bottom: 20px;
+}
+.lembrete strong {
+  display: block;
+  color: #e8590c;
+}
+
+
 @media (max-width: 576px) {
   .brand-title { font-size: 22px; }
   #form-atividade { padding: 18px; }
