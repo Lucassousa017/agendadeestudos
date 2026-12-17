@@ -75,6 +75,7 @@ footer { margin-top: 30px; color: #555; }
   color: #e8590c;
 }
 
+.imagem-painel { max-width: 100%; border-radius: 5px; }
 
 @media (max-width: 576px) {
   .brand-title { font-size: 22px; }
