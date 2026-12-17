@@ -1,0 +1,67 @@
+body {
+  background: #f2f2f2;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+
+.navbar { background: #111; padding: 15px; }
+.navbar-brand { color: white !important; }
+.brand-title {
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0 #e8590c;
+}
+
+main.container { max-width: 1050px; }
+.introducao h1 { font-size: 26px; font-weight: bold; }
+
+
+#form-atividade, .painel-lateral, .row.text-center.g-2.mb-4, #lista .card {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#form-atividade { padding: 25px; margin: 0; height: 100%; align-content: flex-start; }
+.form-label { font-weight: bold; }
+
+.painel-lateral {
+  width: 100%;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  text-align: center;
+}
+.emoji-grande { font-size: 50px; }
+.linha-emojis { display: flex; gap: 15px; font-size: 25px; }
+
+.row.text-center.g-2.mb-4 { padding: 18px 5px; margin-left: 0; margin-right: 0; }
+
+
+.titulo-formulario, #lista .card-title {
+  color: #e8590c;
+  font-weight: bold;
+}
+
+
+.btn-primary, #lista .btn-success { background: #222; border-color: #222; }
+.btn-primary:hover, #lista .btn-success:hover { background: #444; border-color: #444; }
+#lista .btn-outline-danger { color: #222; border-color: #222; }
+#lista .btn-outline-danger:hover { background: #222; color: white; }
+
+
+#lista .badge { background: #e5e5e5; color: #111; }
+#lista .atividade-concluida { background: #eee; border-left: 4px solid #111; }
+
+footer { margin-top: 30px; color: #555; }
+
+
+@media (max-width: 576px) {
+  .brand-title { font-size: 22px; }
+  #form-atividade { padding: 18px; }
+}
